@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 基于 FPGA 在 Basys3 上实现的火灾报警器
 
 ## 功能介绍：
@@ -49,7 +48,3 @@
 |红感|DO|Basys3: JA1|
 |烟感|AO|ADC: CH1|
 |温感|AO|ADC: CH0|
-=======
-# basys3-fpga-flame-alarm
-基于 FPGA 在 Basys3 上实现的火灾报警器。Fire alarm implemented on Basys3 using FPGA
->>>>>>> 257571c0161a71c04da9d16fa90076e19bf38ba6
